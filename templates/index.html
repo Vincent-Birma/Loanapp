@@ -1,0 +1,26 @@
+<html>
+<head>
+	<link rel ='stylesheet' href ="{{url_for('static',filename ='style.css')}}">
+	<title>Loan Approval System</title>
+</head>
+<body>
+	<div class ='header'>
+		<h3>Abbey Microfinance</h3>
+	</div>
+	<div class ='section'>
+		<form method ='POST' action = '/predictions'>
+			<h4>Loan Approval System</h4>
+			<label>Income</label>
+			<input type ='text' name ='income'>
+			<label>Credit Score</label>
+			<input type ='text' name ='csore'>
+			<label>Loan Amount</label>
+			<input type ='text' name ='lamt'>
+			<button>Check approval</button>
+			{% if result %}
+				<h3>{{result}}</h3>
+			{% endif %} 
+		</form>
+	</div>
+</body>
+</html>

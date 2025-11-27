@@ -1,0 +1,37 @@
+.header{
+	text-align:center;
+	font-size: 26px;
+	background-color: brown;
+	color: whitesmoke;
+}
+body{
+	margin: 0;
+}
+form{
+	display: flex;
+	align-items:center;
+	flex-direction:column;
+	justify-content:center;
+}
+label{
+	margin:8px;
+	font-size:20px;
+}
+input[type ='text']{
+	color: green;
+}
+.section{
+	margin-top:100px;
+	border: 2px solid teal;
+}
+button{
+	cursor:pointer;
+	margin:5px;
+	border-radius:10px;
+	height:35px;
+	color:white;
+	background-color:green;
+}
+h4{
+	font-size:20px;
+}
